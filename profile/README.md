@@ -14,8 +14,8 @@ understand economic evaluation but may not be programmers.
 - One-way, probabilistic and scenario sensitivity analysis, plus
   value-of-information analysis (EVPI and EVPPI)
 - A live-formula Excel workbook of each model, laid out for review
-- A connector and a skill for Claude, so that Claude can build, change and
-  check a model with you, or recreate one from a published paper
+- A connector for Claude, so that Claude can build, change and check a model
+  with you, or recreate one from a published paper
 - Canada-first defaults that follow CADTH (CDA-AMC) economic evaluation guidance
 
 **Documents**
@@ -23,9 +23,7 @@ understand economic evaluation but may not be programmers.
 Public documents are in [hecomatics-docs](https://github.com/Hecomatics/hecomatics-docs):
 
 - [User manual (PDF)](https://github.com/Hecomatics/hecomatics-docs/blob/main/manual/hecomatics-user-manual.pdf)
-- [Hecomatics with Claude (PDF)](https://github.com/Hecomatics/hecomatics-docs/blob/main/claude/hecomatics-with-claude.pdf),
-  and the [Claude skill](https://github.com/Hecomatics/hecomatics-docs/tree/main/claude)
-- [Model format references](https://github.com/Hecomatics/hecomatics-docs/tree/main/model-format)
+- [Hecomatics with Claude (PDF)](https://github.com/Hecomatics/hecomatics-docs/blob/main/claude/hecomatics-with-claude.pdf)
 
 **Status:** an invite-only pilot is running at
 [app.hecomatics.com](https://app.hecomatics.com). Visitors can open the bundled
