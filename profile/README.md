@@ -24,7 +24,6 @@ Public documents are in [hecomatics-docs](https://github.com/Hecomatics/hecomati
 
 - [User manual (PDF)](https://github.com/Hecomatics/hecomatics-docs/blob/main/manual/hecomatics-user-manual.pdf)
 - [Hecomatics with Claude (PDF)](https://github.com/Hecomatics/hecomatics-docs/blob/main/claude/hecomatics-with-claude.pdf)
-- [Model format references](https://github.com/Hecomatics/hecomatics-docs/tree/main/model-format)
 
 **Status:** an invite-only pilot is running at
 [app.hecomatics.com](https://app.hecomatics.com). Visitors can open the bundled
